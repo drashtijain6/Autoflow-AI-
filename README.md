@@ -9,25 +9,6 @@ This project combines a polished React command center with a FastAPI backend, Mo
 
 ## Prototype Screens
 
-Add your product screenshots inside:
-
-```text
-docs/screenshots/
-```
-
-Recommended file names:
-
-- `landing.png`
-- `dashboard.png`
-- `workflow-monitor.png`
-- `workflow-builder.png`
-- `alerts.png`
-- `audit-trail.png`
-- `analytics.png`
-- `agent-activity.png`
-
-Once you add them, this section will render nicely on GitHub:
-
 ### Landing Page
 
 ![Landing Page](docs/screenshots/landing.png)
