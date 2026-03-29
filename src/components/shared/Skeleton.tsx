@@ -1,0 +1,13 @@
+import { cn } from '@/lib/utils';
+
+interface SkeletonProps {
+  className?: string;
+}
+
+function Skeleton({ className }: SkeletonProps) {
+  return (
+    <div className={cn("animate-pulse bg-slate-200 rounded-md", className)} />
+  );
+}
+
+export { Skeleton };
